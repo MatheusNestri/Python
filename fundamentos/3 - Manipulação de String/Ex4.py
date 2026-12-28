@@ -2,7 +2,7 @@
 # By Matheus Nestri Oliveira
 
 frase = input("Digite uma frase: ")
-vogais = "aeiouáéíóúâêîôûãõ"
+vogais = "aeiouàáéíóúâêîôûãõ"
 contador = 0
 consoantes = 0
 total = 0
@@ -20,4 +20,4 @@ quantidade_palavras = len(palavras1)
 
 print(f"Número de vogais: {contador}")
 print(f"Número de consoantes: {consoantes}")
-print(f"Sua frase tem: {quantidade_palavras} frase(s) e {total} letras")
+print(f"Sua frase tem: {quantidade_palavras} palavra(s) e {total} letras")
